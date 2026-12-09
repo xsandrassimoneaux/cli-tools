@@ -48,3 +48,6 @@ Personal development log — notes, findings, and ongoing work.
 ## 2026-11-18
 - Updated CI cache strategy
 - Investigated performance bottleneck, noted findings
+
+## 2026-12-09
+- Added basic retry logic for network requests
